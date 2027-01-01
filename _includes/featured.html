@@ -2,7 +2,7 @@
     <div class="container pure-g">
         {% for item in page.featured %}
             <div class="featured-item {% cycle 'right-image', '' %}">
-                <img class="image" src="{{ item.src | absolute_url }}" alt="{{item.alt}}">
+                <img class="image" src="{{ item.src | relative_url }}" alt="{{item.alt}}">
                 <div class="description">
                     <div class="title">{{ item.title }}</div>
                     <ul>
@@ -10,7 +10,7 @@
                         <li><i class="fa fa-check-circle icon" aria-hidden="true"></i><span> {{ element }}</span> </li>
                         {% endfor %}
                     </ul>
-                    <a class="button outline see-more" href="{{ item.href | absolute_url }}">{{ item.button }}</a>
+                    <a class="button outline see-more" href="{{ item.href | relative_url }}">{{ item.button }}</a>
                 </div>
             </div>
         {% endfor %}
