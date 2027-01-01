@@ -9,13 +9,13 @@
                 <span class="title">{{ post.title }}</span>
                 <span class="date">{{ post.date | date: "%d/%m/%Y" }}</span>
                 <span class="sub-title">{{ post.sub_heading }}</span>
-                <a class="button outline" href="{{ post.url | absolute_url }}">
+                <a class="button outline" href="{{ post.url | relative_url }}">
                     {{ page.news.read }}
                 </a>
             </div>
             {% endfor %}
         </div>
-        <a class="button link see-more" href="{{ page.news.see_more.href | absolute_url }}">
+        <a class="button link see-more" href="{{ page.news.see_more.href | relative_url }}">
             {{ page.news.see_more.button }} <i class="fa fa-chevron-right"></i>
         </a>
     </div>
